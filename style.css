@@ -1,0 +1,118 @@
+:root{
+font-family: "Montserrat", sans-serif;
+  font-family: "Fraunces", serif;
+}
+*,
+*::before,
+*::after{
+  margin:0;
+  padding:0;
+  list-style:none;
+  box-sizing:border-box;
+}
+body{
+  background-color:hsl(30, 38%, 92%);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  margin:0;
+}
+
+.container{
+  width:650px;
+  background-color:hsl(0, 0%, 100%);
+  border-radius:10px;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+
+
+.card__image{
+  background:url(images/image-product-desktop.jpg);
+  background-size:cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+.card__content{
+  padding:2rem;
+}
+p.perfume{
+  font-family:"Montserrat", sans-serif;
+  text-transform:uppercase;
+  color:hsl(228, 12%, 48%);
+  font-weight:500;
+  font-size:13px;
+  letter-spacing:3px;
+  opacity:0.7;
+  margin-bottom:20px;
+}
+.card__content h1{
+font-family: "Fraunces", serif;
+color:hsl(212, 21%, 14%);
+font-weight:700;
+margin-bottom:15px;
+}
+.card__content p{
+  font-family:"Montserrat", sans-serif;
+  font-weight:500;
+  color:hsl(228, 12%, 48%);
+  line-height:1.5em;
+  font-size:15px;
+  margin-bottom:20px;
+}
+p.price{
+  font-family:"Fraunces", serif;
+  font-weight:700;
+  color:hsl(158, 36%, 37%);
+  font-size:26px;
+}
+span{
+  font-size:14px;
+  font-weight:500;
+  color:hsl(228, 12%, 48%);
+  text-decoration: line-through;
+  position:relative;
+  top:-3px;
+  margin-left:10px;
+}
+.btn{
+  width:100%;
+  border:none;
+  background-color:hsl(158, 36%, 37%);
+  padding:14px 17px;
+  color:#fff;
+  border-radius:10px;
+  cursor:pointer;
+}
+.btn img{
+  position:relative;
+  top:3px;
+  margin-right:10px;
+}
+.btn:hover{
+  background-color:hsl(158, 42%, 18%);
+}
+
+@media screen and (max-width:600px){
+.container{
+  grid-template-columns: 1fr;
+  width:80%;
+  max-height:100vh;
+}
+
+
+.card__image{
+  background:url(images/image-product-mobile.jpg);
+  height:450px;
+  background-size:cover;
+  object-fit: cover;
+  background-repeat: no-repeat;
+  background-position:center;
+}
+  
+
+}
